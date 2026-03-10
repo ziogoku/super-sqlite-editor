@@ -166,7 +166,7 @@ if ($conn && $_SERVER['REQUEST_METHOD'] == 'POST') {
 
 <sidebar>
     <div style="text-align:center; margin-bottom: 20px;">
-        <a href="/ttalessandria/index.php">
+        <a href="<?= $config['back_url'] ?>">
             <svg width="40" height="40" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#ccff00" stroke="black" stroke-width="2"/><path d="M15 12H9M9 12L12 15M9 12L12 9" stroke="black" stroke-width="2" stroke-linecap="round"/></svg>
         </a>
         <h2 style="font-size: 14px; color: #ccff00;"><?= $titolo ?></h2>
